@@ -1,5 +1,5 @@
 {
-  "name": "espocrm-mcp-server",
+  "name": "@iflow-mcp/zaphod-black-espomcp",
   "version": "1.0.0",
   "description": "Model Context Protocol (MCP) server for EspoCRM integration with comprehensive CRM operations",
   "main": "build/index.js",
@@ -17,7 +17,7 @@
     "docker:run": "docker run -p 3000:3000 --env-file .env espocrm-mcp-server"
   },
   "bin": {
-    "espocrm-mcp-server": "./build/index.js"
+    "iflow-mcp-zaphod-black-espomcp": "./build/index.js"
   },
   "keywords": [
     "mcp",
